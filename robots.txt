@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://furniture.skrakiba92.workers.dev/sitemap.xml
